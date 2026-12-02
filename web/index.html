@@ -55,7 +55,7 @@
   <nav class="panel"><a href="https://github.com/chasebuilds/pdf-qa-local">Code</a><a href="https://github.com/chasebuilds/pdf-qa-local#benchmark">Benchmark</a><a href="https://chasebuilds.github.io">Chase Builds</a></nav>
   <section class="panel">
     <h1>Ask your PDFs</h1>
-    <p>Answers cite the file and page. The PDFs, the search index and both models stay in this browser; nothing is uploaded.</p>
+    <p>Answers cite the file and page. The PDFs, the search index and both models stay in this browser; your files are not uploaded.</p>
     <p class="muted">Loaded: <span id="docs">loading the three invented sample manuals</span></p>
     <p><label>Use your own PDFs: <input id="files" type="file" accept="application/pdf" multiple></label>
        <label><input id="replace" type="checkbox" checked> replace the samples</label></p>
@@ -83,5 +83,9 @@
   <p class="muted">Text-layer PDFs only, no OCR. A small extractive model picks the answer span from one passage, so it quotes rather than explains. Check the cited page. Chase Builds, MIT license.</p>
 </main>
 <script type="module" src="app.js"></script>
+<!-- cb-badge:start -->
+<style>.cb-badge{all:initial;position:fixed;left:12px;bottom:var(--cb-b,12px);z-index:2147483000;display:flex;align-items:center;gap:8px;box-sizing:border-box;max-width:calc(100vw - 24px);padding:4px 4px 4px 5px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.8);border-radius:999px;box-shadow:0 6px 20px -6px rgba(28,26,43,.28),0 1px 2px rgba(28,26,43,.10);font:500 12.5px/1 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#1c1a2b}.cb-badge.cb-badge-right{left:auto;right:12px}.cb-badge .cb-badge-cc{all:unset;display:inline-flex;align-items:center;justify-content:center;flex:none;width:20px;height:20px;border-radius:50%;background:#1c1a2b;color:#fff;font:700 8.5px/1 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;letter-spacing:.02em}.cb-badge .cb-badge-name{all:unset;cursor:pointer;color:#1c1a2b;white-space:nowrap;font:500 12.5px/1 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}.cb-badge .cb-badge-name:hover{text-decoration:underline}.cb-badge .cb-badge-hire{all:unset;cursor:pointer;flex:none;padding:5px 10px;border-radius:999px;background:#1c1a2b;color:#fff;white-space:nowrap;font:600 12px/1 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}.cb-badge .cb-badge-hire:hover{background:#3a3550}.cb-badge a:focus-visible{outline:2px solid #1c1a2b;outline-offset:2px}@media (max-width:479.98px){.cb-badge .cb-badge-name{display:none}}@media print{.cb-badge{display:none}}</style>
+<aside class="cb-badge" aria-label="Chase Builds"><span class="cb-badge-cc" aria-hidden="true">CC</span><a class="cb-badge-name" href="https://chasebuilds.github.io/?utm_source=demo&amp;utm_medium=badge&amp;utm_campaign=pdf-qa-local" rel="noopener">Chase Caicedo &middot; Chase Builds</a><a class="cb-badge-hire" href="https://chasebuilds.github.io/?utm_source=demo&amp;utm_medium=badge&amp;utm_campaign=pdf-qa-local#hire" rel="noopener">Hire me</a></aside>
+<!-- cb-badge:end -->
 </body>
 </html>
